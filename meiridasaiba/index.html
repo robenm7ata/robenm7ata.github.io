@@ -1,0 +1,1197 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>每日大赛_每日大赛赛程与参与_今日黑星</title>
+<meta name="description" content="每日大赛官方门户：每日大赛赛程、参与方式、奖项规则与今日黑星荣誉榜一页了解，聚焦公平竞技与创作展示，让每次参与都被看见。">
+<meta name="keywords" content="每日大赛,每日大赛赛程,今日黑星,每日大赛参与,每日大赛规则">
+<meta name="theme-color" content="#1f2d5a">
+<link rel="canonical" href="https://www.dailycontest.example/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "每日大赛",
+  "alternateName": "每日大赛 · 今日黑星",
+  "url": "https://www.dailycontest.example/",
+  "description": "每日大赛官方门户，提供每日大赛赛程、参与方式、评奖规则与今日黑星荣誉榜。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "每日大赛组委会",
+    "url": "https://www.dailycontest.example/"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#e2552b;
+  --brand-dark:#b23e1c;
+  --accent:#ffb703;
+  --ink:#1f2d5a;
+  --ink-soft:#46518a;
+  --neutral-900:#141a2e;
+  --neutral-600:#5a6383;
+  --neutral-200:#dfe3f0;
+  --bg:#f5f7fc;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(31,45,90,.10);
+  --maxw:1200px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--neutral-900);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-dark);text-decoration:none;}
+a:hover{color:var(--brand);}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px;}
+::selection{background:var(--brand);color:#fff;}
+
+.wrap{width:min(100% - 2rem,var(--maxw));margin-inline:auto;}
+
+/* 顶部公告条 */
+.topbar{
+  background:linear-gradient(90deg,var(--ink),#2f4177);
+  color:#eef1fb;
+  font-size:.85rem;
+  padding:.5rem 0;
+}
+.topbar .wrap{display:flex;gap:1rem;justify-content:space-between;align-items:center;flex-wrap:wrap;}
+.topbar strong{color:var(--accent);}
+
+/* 头部导航 */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--neutral-200);
+}
+.navbar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.85rem 0;}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-size:1.28rem;font-weight:800;letter-spacing:.5px;color:var(--ink);
+}
+.logo .mark{
+  width:2.1rem;height:2.1rem;border-radius:10px;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  display:grid;place-items:center;color:#fff;font-size:1.05rem;
+  box-shadow:0 6px 14px rgba(226,85,43,.35);
+}
+.logo span.accent{color:var(--brand);}
+nav ul{list-style:none;display:flex;gap:1.1rem;margin:0;padding:0;flex-wrap:wrap;}
+nav a{
+  display:inline-block;padding:.35rem .2rem;color:var(--ink-soft);
+  font-size:.95rem;font-weight:600;border-bottom:2px solid transparent;
+  transition:color .2s,border-color .2s;
+}
+nav a:hover,nav a:focus{border-color:var(--brand);color:var(--ink);}
+.nav-actions{display:flex;align-items:center;gap:.5rem;}
+.btn{
+  border:0;cursor:pointer;border-radius:999px;font:inherit;font-weight:700;
+  padding:.62rem 1.29rem;transition:transform .18s,box-shadow .18s,background .18s,color .18s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 18px rgba(226,85,43,.30);}
+.btn-primary:hover{background:var(--brand-dark);transform:translateY(-2px);}
+.btn-ghost{background:#fff;color:var(--ink);border:1px solid var(--neutral-200);}
+.btn-ghost:hover{border-color:var(--brand);color:var(--brand-dark);}
+.menu-toggle{display:none;background:#fff;border:1px solid var(--neutral-200);border-radius:10px;padding:.4rem .55rem;font-size:1.2rem;line-height:1;cursor:pointer;color:var(--ink);}
+
+/* 主视觉 */
+.hero{
+  position:relative;
+  background:
+    radial-gradient(1100px 600px at 85% -10%, rgba(255,183,3,.35), transparent 60%),
+    linear-gradient(135deg,#1f2d5a 0%,#2c3f74 55%,#3a2663 100%);
+  color:#f4f6ff;
+  padding:4.2rem 0 4.6rem;
+  overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background-image:radial-gradient(rgba(255,255,255,.09) 1px, transparent 1px);
+  background-size:22px 22px;pointer-events:none;
+}
+.hero .wrap{position:relative;display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center;}
+.hero-tag{
+  display:inline-flex;align-items:center;gap:.45rem;
+  background:rgba(255,183,3,.16);border:1px solid rgba(255,183,3,.55);
+  color:var(--accent);font-weight:700;font-size:.82rem;
+  padding:.28rem .8rem;border-radius:999px;margin-bottom:1.1rem;
+}
+.hero h1{
+  font-size:clamp(1.85rem,3.6vw,2.95rem);
+  line-height:1.25;margin:0 0 1rem;font-weight:800;letter-spacing:.5px;
+}
+.hero h1 em{font-style:normal;color:var(--accent);}
+.hero p.lead{font-size:1.03rem;color:#d6dcf5;margin:0 0 1.6rem;max-width:38rem;}
+.hero-cta{display:flex;gap:.8rem;flex-wrap:wrap;}
+.hero-cta .btn-ghost{background:rgba(255,255,255,.1);color:#fff;border-color:rgba(255,255,255,.4);}
+.hero-cta .btn-ghost:hover{background:rgba(255,255,255,.2);color:#fff;border-color:var(--accent);}
+.hero-stats{display:flex;gap:1.6rem;margin-top:2rem;flex-wrap:wrap;}
+.hero-stats div{min-width:5.5rem;}
+.hero-stats b{display:block;font-size:1.55rem;color:var(--accent);font-weight:800;}
+.hero-stats span{font-size:.82rem;color:#b9c2e8;}
+
+/* 今日黑星卡片 */
+.star-card{
+  background:linear-gradient(160deg,rgba(255,255,255,.14),rgba(255,255,255,.05));
+  border:1px solid rgba(255,255,255,.22);
+  border-radius:22px;padding:1.3rem;backdrop-filter:blur(6px);
+  box-shadow:0 20px 50px rgba(0,0,0,.25);
+}
+.star-card h2{font-size:1rem;margin:.7rem 0 .2rem;color:#fff;font-weight:700;}
+.star-card .role{font-size:.85rem;color:var(--accent);font-weight:700;margin:0 0 .6rem;}
+.star-card p{font-size:.88rem;color:#c9d1f0;margin:0;}
+.star-card .badge-row{display:flex;gap:.4rem;flex-wrap:wrap;margin-top:.9rem;}
+.badge{font-size:.72rem;padding:.2rem .6rem;border-radius:999px;background:rgba(226,85,43,.22);color:#ffd6c4;border:1px solid rgba(226,85,43,.5);}
+.star-img{border-radius:16px;overflow:hidden;aspect-ratio:16/10;background:#22306a;}
+.star-img img{width:100%;height:100%;object-fit:cover;}
+
+/* 通用区块 */
+section{padding:3.6rem 0;}
+.section-head{max-width:44rem;margin-bottom:2rem;}
+.section-head .eyebrow{
+  color:var(--brand-dark);font-weight:800;font-size:.82rem;letter-spacing:1.5px;
+  text-transform:uppercase;margin:0 0 .4rem;
+}
+.section-head h2{font-size:clamp(1.4rem,2.4vw,1.95rem);margin:0 0 .7rem;color:var(--ink);font-weight:800;}
+.section-head p{margin:0;color:var(--neutral-600);}
+.alt-bg{background:#fff;}
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem;}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.6rem;}
+.card{
+  background:var(--card);border-radius:var(--radius);border:1px solid var(--neutral-200);
+  padding:1.5rem;box-shadow:var(--shadow);
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:0 18px 38px rgba(31,45,90,.16);border-color:rgba(226,85,43,.35);}
+.card h3{font-size:1.1rem;margin:.5rem 0 .55rem;color:var(--ink);}
+.card p{margin:0;color:var(--neutral-600);font-size:.95rem;}
+.icon-round{
+  width:2.9rem;height:2.9rem;border-radius:14px;display:grid;place-items:center;
+  background:linear-gradient(135deg,rgba(226,85,43,.16),rgba(255,183,3,.22));
+  font-size:1.35rem;
+}
+
+/* 赛程列表 */
+.filter-bar{display:flex;gap:.6rem;flex-wrap:wrap;align-items:center;margin-bottom:1.4rem;}
+.chip{
+  border:1px solid var(--neutral-200);background:#fff;color:var(--ink-soft);
+  border-radius:999px;padding:.42rem 1rem;cursor:pointer;font:inherit;font-size:.9rem;font-weight:600;
+  transition:all .18s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark);}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;}
+.search-box{
+  margin-left:auto;display:flex;align-items:center;gap:.5rem;
+  border:1px solid var(--neutral-200);border-radius:999px;padding:.32rem .9rem;background:#fff;
+}
+.search-box input{border:0;outline:none;font:inherit;font-size:.9rem;width:11rem;color:var(--neutral-900);background:transparent;}
+.sched-list{display:grid;gap:.9rem;}
+.sched-item{
+  display:grid;grid-template-columns:90px 1fr auto;gap:1rem;align-items:center;
+  background:#fff;border:1px solid var(--neutral-200);border-radius:var(--radius);
+  padding:1rem 1.2rem;transition:box-shadow .2s,border-color .2s,transform .2s;
+}
+.sched-item:hover{box-shadow:var(--shadow);border-color:rgba(226,85,43,.4);transform:translateX(4px);}
+.sched-date{
+  background:linear-gradient(135deg,var(--ink),#33477f);color:#fff;border-radius:12px;
+  text-align:center;padding:.55rem .3rem;line-height:1.2;
+}
+.sched-date b{display:block;font-size:1.3rem;font-weight:800;}
+.sched-date span{font-size:.72rem;color:#c8d1f2;}
+.sched-main h3{margin:0 0 .25rem;font-size:1.02rem;color:var(--ink);}
+.sched-main p{margin:0;font-size:.88rem;color:var(--neutral-600);}
+.sched-tag{font-size:.75rem;font-weight:700;color:var(--brand-dark);background:rgba(226,85,43,.1);border-radius:999px;padding:.2rem .7rem;white-space:nowrap;}
+
+/* 今日黑星荣誉榜 */
+.honor-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem;}
+.honor{
+  background:#fff;border-radius:20px;overflow:hidden;border:1px solid var(--neutral-200);
+  box-shadow:var(--shadow);display:flex;flex-direction:column;
+  transition:transform .25s,box-shadow .25s;
+}
+.honor:hover{transform:translateY(-6px);box-shadow:0 22px 44px rgba(31,45,90,.18);}
+.honor .cover{aspect-ratio:16/10;position:relative;overflow:hidden;background:#22306a;}
+.honor .cover img{width:100%;height:100%;object-fit:cover;transition:transform .5s;}
+.honor:hover .cover img{transform:scale(1.07);}
+.honor .rank{
+  position:absolute;top:.7rem;left:.7rem;background:var(--accent);color:#1f2d5a;
+  font-weight:800;font-size:.78rem;padding:.2rem .65rem;border-radius:999px;
+}
+.honor .body{padding:1.1rem 1.2rem 1.3rem;display:flex;flex-direction:column;gap:.55rem;flex:1;}
+.honor h3{margin:0;font-size:1.05rem;color:var(--ink);}
+.honor p{margin:0;font-size:.9rem;color:var(--neutral-600);}
+.honor .meta{display:flex;align-items:center;justify-content:space-between;gap:.5rem;margin-top:auto;padding-top:.6rem;border-top:1px dashed var(--neutral-200);}
+.like-btn{
+  border:1px solid var(--neutral-200);background:#fff;border-radius:999px;cursor:pointer;
+  font:inherit;font-size:.85rem;font-weight:700;color:var(--brand-dark);
+  padding:.32rem .85rem;display:inline-flex;gap:.35rem;align-items:center;transition:all .18s;
+}
+.like-btn:hover{border-color:var(--brand);background:rgba(226,85,43,.08);}
+.like-btn[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;}
+.icon-btn{
+  border:1px solid var(--neutral-200);background:#fff;border-radius:999px;cursor:pointer;
+  width:2.2rem;height:2.2rem;display:grid;place-items:center;font-size:.95rem;color:var(--neutral-600);
+  transition:all .18s;
+}
+.icon-btn:hover{border-color:var(--brand);color:var(--brand-dark);}
+.icon-btn[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:#1f2d5a;}
+
+/* 参与方式 */
+.steps{counter-reset:step;display:grid;grid-template-columns:repeat(4,1fr);gap:1.3rem;}
+.step{
+  position:relative;background:#fff;border:1px solid var(--neutral-200);border-radius:var(--radius);
+  padding:1.6rem 1.3rem 1.3rem;box-shadow:var(--shadow);
+}
+.step::before{
+  counter-increment:step;content:counter(step);
+  position:absolute;top:-.85rem;left:1.2rem;
+  width:2rem;height:2rem;border-radius:50%;
+  background:linear-gradient(135deg,var(--brand),var(--accent));color:#fff;
+  display:grid;place-items:center;font-weight:800;font-size:.95rem;
+  box-shadow:0 6px 14px rgba(226,85,43,.35);
+}
+.step h3{margin:.6rem 0 .45rem;font-size:1rem;color:var(--ink);}
+.step p{margin:0;font-size:.9rem;color:var(--neutral-600);}
+
+/* FAQ */
+.faq{display:grid;gap:.75rem;max-width:56rem;}
+.faq-item{background:#fff;border:1px solid var(--neutral-200);border-radius:14px;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:#fff;border:0;cursor:pointer;font:inherit;font-weight:700;
+  color:var(--ink);padding:1rem 1.2rem;display:flex;justify-content:space-between;align-items:center;gap:1rem;
+  transition:background .18s;
+}
+.faq-q:hover{background:#f7f9ff;}
+.faq-q .plus{color:var(--brand);font-weight:800;transition:transform .25s;}
+.faq-item.open .faq-q .plus{transform:rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;color:var(--neutral-600);}
+.faq-a p{margin:0;padding:0 1.2rem 1.1rem;font-size:.93rem;}
+
+/* 数据/资讯 */
+.news-list{display:grid;gap:1rem;}
+.news-item{
+  display:grid;grid-template-columns:120px 1fr;gap:1.1rem;align-items:start;
+  background:#fff;border:1px solid var(--neutral-200);border-radius:var(--radius);padding:.9rem;
+  transition:border-color .2s,box-shadow .2s;
+}
+.news-item:hover{border-color:rgba(226,85,43,.45);box-shadow:var(--shadow);}
+.news-item img{border-radius:12px;aspect-ratio:4/3;object-fit:cover;width:100%;}
+.news-item h3{margin:0 0 .35rem;font-size:1rem;color:var(--ink);}
+.news-item p{margin:0;font-size:.88rem;color:var(--neutral-600);}
+.news-item time{font-size:.78rem;color:var(--brand-dark);font-weight:700;}
+
+/* 订阅/CTA */
+.cta-band{
+  background:linear-gradient(135deg,#1f2d5a,#3a2663);color:#fff;border-radius:26px;
+  padding:2.6rem;display:grid;grid-template-columns:1fr 320px;gap:2rem;align-items:center;
+}
+.cta-band h2{margin:0 0 .6rem;font-size:1.6rem;}
+.cta-band p{margin:0;color:#c9d1f0;font-size:.95rem;}
+.subscribe{display:flex;gap:.6rem;flex-wrap:wrap;}
+.subscribe input{
+  flex:1;min-width:9rem;border:1px solid rgba(255,255,255,.35);background:rgba(255,255,255,.1);
+  color:#fff;border-radius:999px;padding:.65rem 1.1rem;font:inherit;font-size:.9rem;outline:none;
+}
+.subscribe input::placeholder{color:#b7c0e2;}
+.subscribe input:focus{border-color:var(--accent);}
+
+/* 页脚 */
+footer.site{background:#141a2e;color:#aab3d2;padding:3rem 0 1.6rem;margin-top:2rem;}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2rem;}
+footer.site h3{color:#fff;font-size:.95rem;margin:0 0 .8rem;}
+footer.site p{font-size:.86rem;margin:0 0 .7rem;}
+footer.site ul{list-style:none;margin:0;padding:0;display:grid;gap:.45rem;font-size:.86rem;}
+footer.site a{color:#aab3d2;}
+footer.site a:hover{color:var(--accent);}
+.foot-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.1rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.8rem;
+}
+
+/* 悬浮按钮 */
+.fab{
+  position:fixed;right:1rem;bottom:1.2rem;z-index:60;display:grid;gap:.6rem;
+}
+.fab button{
+  width:2.9rem;height:2.9rem;border-radius:50%;border:1px solid var(--neutral-200);background:#fff;
+  color:var(--ink);cursor:pointer;font-size:1.05rem;box-shadow:0 8px 20px rgba(31,45,90,.18);
+  display:grid;place-items:center;transition:transform .18s,background .18s,color .18s;
+}
+.fab button:hover{background:var(--brand);color:#fff;transform:translateY(-3px);}
+#toTop{opacity:0;pointer-events:none;transition:opacity .25s;}
+#toTop.show{opacity:1;pointer-events:auto;}
+
+/* Toast */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#141a2e;color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.88rem;box-shadow:0 12px 30px rgba(0,0,0,.3);opacity:0;pointer-events:none;
+  transition:opacity .25s,transform .25s;z-index:80;
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+
+/* 弹窗 */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(20,26,46,.55);display:none;place-items:center;
+  padding:1rem;z-index:90;backdrop-filter:blur(3px);
+}
+.modal-mask.open{display:grid;}
+.modal{
+  background:#fff;border-radius:20px;max-width:34rem;width:100%;padding:1.8rem;box-shadow:0 24px 60px rgba(0,0,0,.3);
+  max-height:86vh;overflow:auto;
+}
+.modal h2{margin:0 0 .6rem;font-size:1.25rem;color:var(--ink);}
+.modal p{font-size:.93rem;color:var(--neutral-600);margin:0 0 1rem;}
+.modal .close{float:right;border:0;background:#f2f4fb;border-radius:50%;width:2rem;height:2rem;cursor:pointer;color:var(--neutral-600);font-size:1rem;}
+.modal .close:hover{background:var(--brand);color:#fff;}
+
+.hidden{display:none !important;}
+
+/* 响应式断点 */
+@media (max-width:1024px){
+  .hero .wrap{grid-template-columns:1fr;gap:2rem;}
+  .grid-3{grid-template-columns:repeat(2,1fr);}
+  .honor-grid{grid-template-columns:repeat(2,1fr);}
+  .steps{grid-template-columns:repeat(2,1fr);}
+  .cta-band{grid-template-columns:1fr;}
+  .foot-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  nav ul{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--neutral-200);
+    flex-direction:column;gap:0;padding:.5rem 1rem 1rem;display:none;
+    box-shadow:0 16px 30px rgba(31,45,90,.14);
+  }
+  nav ul.open{display:flex;}
+  nav a{display:block;padding:.7rem .2rem;border-bottom:1px solid #f0f2f8;}
+  .menu-toggle{display:block;}
+  .navbar{position:relative;}
+  .nav-actions .btn-primary{display:none;}
+  .grid-3,.grid-2,.honor-grid{grid-template-columns:1fr;}
+  .steps{grid-template-columns:1fr;}
+  .sched-item{grid-template-columns:70px 1fr;grid-template-areas:"d m" "t t";gap:.7rem;}
+  .sched-date{grid-area:d;}
+  .sched-main{grid-area:m;}
+  .sched-tag{grid-area:t;justify-self:start;}
+  .news-item{grid-template-columns:1fr;}
+  .search-box{margin-left:0;width:100%;}
+  .search-box input{width:100%;}
+  section{padding:2.6rem 0;}
+  .hero{padding:2.8rem 0 3rem;}
+  .foot-grid{grid-template-columns:1fr;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none !important;animation:none !important;scroll-behavior:auto !important;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="wrap">
+    <span>每日大赛 · 2026年12月赛季正在进行，共 <strong>42</strong> 场赛事报名中</span>
+    <span>今日黑星评选结果每日 20:00 公布</span>
+  </div>
+</div>
+
+<header class="site">
+  <div class="wrap navbar">
+    <a href="#top" class="logo" aria-label="每日大赛 首页">
+      <span class="mark" aria-hidden="true">赛</span>
+      <span>每日<span class="accent">大赛</span></span>
+    </a>
+    <nav aria-label="主导航">
+      <ul id="navList">
+        <li><a href="#about">赛事简介</a></li>
+        <li><a href="#schedule">每日赛程</a></li>
+        <li><a href="#blackstar">今日黑星</a></li>
+        <li><a href="#honor">荣誉榜</a></li>
+        <li><a href="#join">参与方式</a></li>
+        <li><a href="#news">赛事资讯</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+    <div class="nav-actions">
+      <button class="btn btn-primary" id="openJoin">报名参赛</button>
+      <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="navList" aria-label="展开导航菜单">☰</button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap">
+      <div>
+        <span class="hero-tag">★ 每日大赛 · 公平 · 公开 · 每日揭晓</span>
+        <h1 id="heroTitle">每日大赛：把每天的坚持，<em>变成看得见的成绩</em></h1>
+        <p class="lead">
+          每日大赛是一场面向所有人的常态化竞赛。我们每天开设多个赛道，从创意表达、技能挑战到团队协作，
+          只要今天愿意动笔、动脑、动手，就能站上属于你的赛场。每天的优胜者被评为「今日黑星」，
+          在黑星展示墙上获得专属荣誉，并被更多同行看见。
+        </p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#schedule">查看今日赛程</a>
+          <button class="btn btn-ghost" id="playVideo">了解参赛流程</button>
+        </div>
+        <div class="hero-stats">
+          <div><b>1,286</b><span>累计参与选手</span></div>
+          <div><b>42</b><span>本周进行中赛事</span></div>
+          <div><b>365</b><span>每日不间断开赛</span></div>
+          <div><b>96%</b><span>选手表示会再报名</span></div>
+        </div>
+      </div>
+      <aside class="star-card" aria-label="今日黑星速览">
+        <div class="star-img">
+          <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=800&q=70" alt="今日黑星获奖者在每日大赛现场领奖的瞬间">
+        </div>
+        <h2>12月3日 · 今日黑星</h2>
+        <p class="role">创意赛道 · 冠军｜林见微</p>
+        <p>以一组城市清晨的手绘速写，拆解了「通勤」与「秩序」的关系，拿下每日大赛评委组的满分推荐。</p>
+        <div class="badge-row">
+          <span class="badge">原创作品</span>
+          <span class="badge">评委满分</span>
+          <span class="badge">连续参赛 21 天</span>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <!-- 赛事简介 -->
+  <section id="about" class="alt-bg" aria-labelledby="aboutTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">About Daily Contest</p>
+        <h2 id="aboutTitle">什么是每日大赛</h2>
+        <p>
+          每日大赛不是一次性的比拼，而是一条持续一年、每天更新的长线赛道。它用固定的开赛节奏降低参与门槛，
+          用清晰的评分规则保证公平，用「今日黑星」把优秀的新面孔推到台前。
+        </p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <div class="icon-round" aria-hidden="true">⚖️</div>
+          <h3>统一规则，公开评分</h3>
+          <p>每日大赛的每个赛道都公布评分维度与权重，评委打分与大众投票各占一定比例，选手可在赛后查看完整评分反馈，知道差距在哪里。</p>
+        </article>
+        <article class="card">
+          <div class="icon-round" aria-hidden="true">🕗</div>
+          <h3>每日开赛，随时加入</h3>
+          <p>每日大赛每天 08:00 发布当日题目，22:00 截止提交，20:00 公布「今日黑星」。错过当日也不用遗憾，第二天就有新的赛题等待你上线。</p>
+        </article>
+        <article class="card">
+          <div class="icon-round" aria-hidden="true">🌟</div>
+          <h3>今日黑星，专属曝光</h3>
+          <p>当日综合分最高的选手获得「今日黑星」称号，进入荣誉榜并得到首页推荐位。这项荣誉被视为每日大赛体系里最直接的认可。</p>
+        </article>
+        <article class="card">
+          <div class="icon-round" aria-hidden="true">🤝</div>
+          <h3>团队与个人并行</h3>
+          <p>每日大赛既支持个人单挑，也开放 2 至 4 人的小队报名。团队赛强调分工与协作，很多选手在这里找到了长期搭档。</p>
+        </article>
+        <article class="card">
+          <div class="icon-round" aria-hidden="true">📈</div>
+          <h3>成长曲线可追踪</h3>
+          <p>每位选手都有个人参赛档案，记录参赛场次、平均得分与名次变化。坚持参赛的人，能直观看到自己三个月的水平提升。</p>
+        </article>
+        <article class="card">
+          <div class="icon-round" aria-hidden="true">🎯</div>
+          <h3>面向真实需求出题</h3>
+          <p>每日大赛的赛题源自真实的工作场景与生活观察，拒绝为比而比的空转，让每一次练习都能反哺到实际创作与工作中。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 每日赛程 -->
+  <section id="schedule" aria-labelledby="scheduleTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Daily Schedule</p>
+        <h2 id="scheduleTitle">每日大赛赛程一览</h2>
+        <p>以下为近期每日大赛的开赛安排，可按赛道筛选或直接搜索赛事名称，快速找到今天想参加的那一场。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="按赛道筛选赛程">
+        <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="creative" aria-pressed="false">创意设计</button>
+        <button class="chip" data-filter="writing" aria-pressed="false">文字写作</button>
+        <button class="chip" data-filter="skill" aria-pressed="false">技能挑战</button>
+        <button class="chip" data-filter="team" aria-pressed="false">团队协作</button>
+        <label class="search-box">
+          <span aria-hidden="true">🔍</span>
+          <input type="search" id="schedSearch" placeholder="搜索赛事名称" aria-label="搜索每日大赛赛事">
+        </label>
+      </div>
+
+      <div class="sched-list" id="schedList">
+        <article class="sched-item" data-cat="creative">
+          <div class="sched-date"><b>03</b><span>12月·周四</span></div>
+          <div class="sched-main">
+            <h3>每日大赛 · 城市清晨速写挑战</h3>
+            <p>以「一天开始时的城市」为题创作，线稿、色彩、拼贴皆可，提交时可附创作说明。</p>
+          </div>
+          <span class="sched-tag">创意设计</span>
+        </article>
+
+        <article class="sched-item" data-cat="writing">
+          <div class="sched-date"><b>04</b><span>12月·周五</span></div>
+          <div class="sched-main">
+            <h3>每日大赛 · 五百字微叙事</h3>
+            <p>限 500 字内写一个完整场景，要求有明确的人物动机与转折，评委看结构也看语感。</p>
+          </div>
+          <span class="sched-tag">文字写作</span>
+        </article>
+
+        <article class="sched-item" data-cat="skill">
+          <div class="sched-date"><b>05</b><span>12月·周六</span></div>
+          <div class="sched-main">
+            <h3>每日大赛 · 三十分钟界面重构</h3>
+            <p>公布一张旧版界面，限时重做信息层级与视觉秩序，考察判断力而非堆砌装饰。</p>
+          </div>
+          <span class="sched-tag">技能挑战</span>
+        </article>
+
+        <article class="sched-item" data-cat="team">
+          <div class="sched-date"><b>06</b><span>12月·周日</span></div>
+          <div class="sched-main">
+            <h3>每日大赛 · 四人协作主题海报</h3>
+            <p>小队报名，四人分别负责文案、构图、用色与呈现，最终合并为一张完整作品。</p>
+          </div>
+          <span class="sched-tag">团队协作</span>
+        </article>
+
+        <article class="sched-item" data-cat="writing">
+          <div class="sched-date"><b>07</b><span>12月·周一</span></div>
+          <div class="sched-main">
+            <h3>每日大赛 · 产品使用说明书改写</h3>
+            <p>把一段晦涩的说明文字改成人人能懂的版本，重点考察信息压缩与读者意识。</p>
+          </div>
+          <span class="sched-tag">文字写作</span>
+        </article>
+
+        <article class="sched-item" data-cat="creative">
+          <div class="sched-date"><b>08</b><span>12月·周二</span></div>
+          <div class="sched-main">
+            <h3>每日大赛 · 单色情绪海报</h3>
+            <p>只允许使用一种主色完成画面表达，考验对明度、留白与节奏的控制力。</p>
+          </div>
+          <span class="sched-tag">创意设计</span>
+        </article>
+
+        <article class="sched-item" data-cat="skill">
+          <div class="sched-date"><b>09</b><span>12月·周三</span></div>
+          <div class="sched-main">
+            <h3>每日大赛 · 数据图表可读性改造</h3>
+            <p>给定一组杂乱数据，要求重新组织为清晰图表，并给出三条可执行结论。</p>
+          </div>
+          <span class="sched-tag">技能挑战</span>
+        </article>
+
+        <article class="sched-item" data-cat="team">
+          <div class="sched-date"><b>10</b><span>12月·周四</span></div>
+          <div class="sched-main">
+            <h3>每日大赛 · 双人对辩写作赛</h3>
+            <p>两名选手就同一议题各写一段立场相反的论述，评分参考逻辑严密性与说服力。</p>
+          </div>
+          <span class="sched-tag">团队协作</span>
+        </article>
+      </div>
+      <p id="schedEmpty" class="hidden" style="color:var(--neutral-600);padding:1rem 0;">没有找到匹配的每日大赛赛事，换个关键词试试。</p>
+    </div>
+  </section>
+
+  <!-- 今日黑星 -->
+  <section id="blackstar" class="alt-bg" aria-labelledby="blackTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Black Star of the Day</p>
+        <h2 id="blackTitle">今日黑星：每天被看见的那个人</h2>
+        <p>
+          「今日黑星」是每日大赛的最高当日荣誉，由专业评委评分与选手互评共同决定。
+          它奖励的未必是最熟练的技巧，而是当天最真诚、最有想法的表达。
+        </p>
+      </div>
+      <div class="grid-2">
+        <div class="card">
+          <h3>评选机制</h3>
+          <p>
+            每日大赛当天所有合规提交的作品统一进入评分池，评委组给出专业分，参赛选手给出互评分，
+            两者按七比三合成总分。得分最高的选手自动获得「今日黑星」，如出现并列则由评委组追加讨论。
+          </p>
+        </div>
+        <div class="card">
+          <h3>黑星权益</h3>
+          <p>
+            获得今日黑星的选手拥有三重展示权益：首页速览位、荣誉榜专属卡片，以及一份由评委撰写的点评。
+            这份点评会说明作品的亮点与可改进之处，往往比奖项本身更有价值。
+          </p>
+        </div>
+      </div>
+      <div class="grid-3" style="margin-top:1.6rem;">
+        <figure class="card" style="margin:0;padding:1.2rem;">
+          <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=900&q=70" alt="每日大赛选手围坐讨论当天的赛题方案" style="border-radius:12px;margin-bottom:.9rem;">
+          <figcaption>
+            <h3>讨论中的赛题现场</h3>
+            <p>每日大赛鼓励选手在开赛前简短交流，但不允许互看作品，以保证提交阶段的独立判断。</p>
+          </figcaption>
+        </figure>
+        <figure class="card" style="margin:0;padding:1.2rem;">
+          <img src="https://images.unsplash.com/photo-1516534775068-ba3e7458af70?auto=format&fit=crop&w=900&q=70" alt="每日大赛评委在评审当日的参赛作品" style="border-radius:12px;margin-bottom:.9rem;">
+          <figcaption>
+            <h3>评委集中评审</h3>
+            <p>评委在每晚 18:00 至 19:40 完成评分，评分维度与权重对所有选手公开可查。</p>
+          </figcaption>
+        </figure>
+        <figure class="card" style="margin:0;padding:1.2rem;">
+          <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=900&q=70" alt="每日大赛今日黑星获奖者在荣誉展示墙前合影" style="border-radius:12px;margin-bottom:.9rem;">
+          <figcaption>
+            <h3>黑星展示墙</h3>
+            <p>累计有 214 位选手获得过今日黑星，他们的作品在展示墙长期保留，可随时回看。</p>
+          </figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- 荣誉榜 -->
+  <section id="honor" aria-labelledby="honorTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Honor Wall</p>
+        <h2 id="honorTitle">近期今日黑星荣誉榜</h2>
+        <p>为你点赞、加入收藏，或复制链接分享给朋友，看看每日大赛里最近被记住的几位选手。</p>
+      </div>
+
+      <div class="honor-grid" id="honorGrid">
+        <article class="honor">
+          <div class="cover">
+            <img src="https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=900&q=70" alt="今日黑星林见微的城市清晨手绘速写作品">
+            <span class="rank">12/03 黑星</span>
+          </div>
+          <div class="body">
+            <h3>林见微 · 城市清晨速写</h3>
+            <p>把早班公交、早餐摊与地铁灯箱画进同一张画面，捕捉了城市刚醒来的那种松弛感。</p>
+            <div class="meta">
+              <button class="like-btn" data-like aria-pressed="false"><span aria-hidden="true">♥</span><span class="count">128</span> 赞</button>
+              <span style="display:flex;gap:.4rem;">
+                <button class="icon-btn" data-fav aria-pressed="false" aria-label="收藏林见微的作品" title="收藏">☆</button>
+                <button class="icon-btn" data-copy aria-label="复制林见微作品链接" title="复制链接">🔗</button>
+              </span>
+            </div>
+          </div>
+        </article>
+
+        <article class="honor">
+          <div class="cover">
+            <img src="https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=900&q=70" alt="今日黑星周桓的五百字微叙事手写稿件">
+            <span class="rank">12/02 黑星</span>
+          </div>
+          <div class="body">
+            <h3>周桓 · 修表铺的十分钟</h3>
+            <p>五百字写尽一位老匠人等待顾客的心情，结尾一句堪称每日大赛当月最稳的收束。</p>
+            <div class="meta">
+              <button class="like-btn" data-like aria-pressed="false"><span aria-hidden="true">♥</span><span class="count">203</span> 赞</button>
+              <span style="display:flex;gap:.4rem;">
+                <button class="icon-btn" data-fav aria-pressed="false" aria-label="收藏周桓的作品" title="收藏">☆</button>
+                <button class="icon-btn" data-copy aria-label="复制周桓作品链接" title="复制链接">🔗</button>
+              </span>
+            </div>
+          </div>
+        </article>
+
+        <article class="honor">
+          <div class="cover">
+            <img src="https://images.unsplash.com/photo-1497215728101-856f4ea42174?auto=format&fit=crop&w=900&q=70" alt="今日黑星苏言在每日大赛界面重构赛道展示的成品">
+            <span class="rank">12/01 黑星</span>
+          </div>
+          <div class="body">
+            <h3>苏言 · 三十分钟界面重构</h3>
+            <p>在限时条件下砍掉了三个冗余模块，反而让核心信息更突出，评委直言「懂得删减才是成熟」。</p>
+            <div class="meta">
+              <button class="like-btn" data-like aria-pressed="false"><span aria-hidden="true">♥</span><span class="count">176</span> 赞</button>
+              <span style="display:flex;gap:.4rem;">
+                <button class="icon-btn" data-fav aria-pressed="false" aria-label="收藏苏言的作品" title="收藏">☆</button>
+                <button class="icon-btn" data-copy aria-label="复制苏言作品链接" title="复制链接">🔗</button>
+              </span>
+            </div>
+          </div>
+        </article>
+
+        <article class="honor">
+          <div class="cover">
+            <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=900&q=70" alt="今日黑星赛队四人在每日大赛协作海报赛道的工作台">
+            <span class="rank">11/30 黑星</span>
+          </div>
+          <div class="body">
+            <h3>四点半小队 · 协作海报</h3>
+            <p>四人分工明确，文案与构图互相让步，最终拿下了团队协作赛道的首个今日黑星。</p>
+            <div class="meta">
+              <button class="like-btn" data-like aria-pressed="false"><span aria-hidden="true">♥</span><span class="count">241</span> 赞</button>
+              <span style="display:flex;gap:.4rem;">
+                <button class="icon-btn" data-fav aria-pressed="false" aria-label="收藏四点半小队的作品" title="收藏">☆</button>
+                <button class="icon-btn" data-copy aria-label="复制四点半小队作品链接" title="复制链接">🔗</button>
+              </span>
+            </div>
+          </div>
+        </article>
+
+        <article class="honor">
+          <div class="cover">
+            <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=900&q=70" alt="今日黑星何柳用数据图表展示的每日大赛分析作品">
+            <span class="rank">11/29 黑星</span>
+          </div>
+          <div class="body">
+            <h3>何柳 · 图表可读性改造</h3>
+            <p>把一张密密麻麻的报表拆成三张图，并用一句话说清结论，被评委称为「信息设计的示范」。</p>
+            <div class="meta">
+              <button class="like-btn" data-like aria-pressed="false"><span aria-hidden="true">♥</span><span class="count">95</span> 赞</button>
+              <span style="display:flex;gap:.4rem;">
+                <button class="icon-btn" data-fav aria-pressed="false" aria-label="收藏何柳的作品" title="收藏">☆</button>
+                <button class="icon-btn" data-copy aria-label="复制何柳作品链接" title="复制链接">🔗</button>
+              </span>
+            </div>
+          </div>
+        </article>
+
+        <article class="honor">
+          <div class="cover">
+            <img src="https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=900&q=70" alt="今日黑星白舟的单色情绪海报作品">
+            <span class="rank">11/28 黑星</span>
+          </div>
+          <div class="body">
+            <h3>白舟 · 单色情绪海报</h3>
+            <p>只用一种橙色就把挤压与舒展两种感受放进同一张画面，留白处理相当克制。</p>
+            <div class="meta">
+              <button class="like-btn" data-like aria-pressed="false"><span aria-hidden="true">♥</span><span class="count">312</span> 赞</button>
+              <span style="display:flex;gap:.4rem;">
+                <button class="icon-btn" data-fav aria-pressed="false" aria-label="收藏白舟的作品" title="收藏">☆</button>
+                <button class="icon-btn" data-copy aria-label="复制白舟作品链接" title="复制链接">🔗</button>
+              </span>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 参与方式 -->
+  <section id="join" class="alt-bg" aria-labelledby="joinTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">How to Join</p>
+        <h2 id="joinTitle">如何参加每日大赛</h2>
+        <p>每日大赛的参与路径只有四步，从看到赛题到拿到评分反馈，全程都不需要复杂的前置条件。</p>
+      </div>
+      <div class="steps">
+        <article class="step">
+          <h3>注册选手档案</h3>
+          <p>填写昵称与擅长方向，系统会按你的偏好推送每日大赛赛题通知，不必每天手动翻找。</p>
+        </article>
+        <article class="step">
+          <h3>选择当日赛道</h3>
+          <p>每天 08:00 题目发布后，在创意、写作、技能、团队四类赛道中挑选当天最想挑战的一场。</p>
+        </article>
+        <article class="step">
+          <h3>限时完成并提交</h3>
+          <p>22:00 前上传作品与创作说明。每日大赛只审阅最终提交版本，中途可以反复修改再交。</p>
+        </article>
+        <article class="step">
+          <h3>查看评分与反馈</h3>
+          <p>20:00 公示「今日黑星」，其余选手也会收到分项得分与评委建议，作为下一次改进的依据。</p>
+        </article>
+      </div>
+
+      <div class="grid-3" style="margin-top:2rem;">
+        <div class="card">
+          <h3>参赛门槛</h3>
+          <p>每日大赛不设学历与职业限制，个人与小队均可报名。团队赛道需要 2 至 4 人，报名时统一填写队名即可。</p>
+        </div>
+        <div class="card">
+          <h3>提交要求</h3>
+          <p>作品需为当日原创，可附 100 字以内的说明。每日大赛禁止使用他人已有作品投稿，一经核实将取消当日成绩。</p>
+        </div>
+        <div class="card">
+          <h3>异议申诉</h3>
+          <p>对评分有疑问的选手可在公示后 24 小时内提交申诉，组委会会在两个工作日内给出书面答复。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 赛事资讯 -->
+  <section id="news" aria-labelledby="newsTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">News &amp; Insight</p>
+        <h2 id="newsTitle">每日大赛资讯与观察</h2>
+        <p>除了赛程本身，我们也整理与每日大赛相关的动态、数据与选手故事，帮助你更了解这个赛场。</p>
+      </div>
+
+      <div class="news-list">
+        <article class="news-item">
+          <img src="https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?auto=format&fit=crop&w=600&q=70" alt="每日大赛12月赛季月度主题公布现场">
+          <div>
+            <time datetime="2026-12-03">2026-12-03</time>
+            <h3>每日大赛12月赛季主题定为「慢一点的日常」</h3>
+            <p>12 月的每日大赛将围绕日常场景展开，赛题会更强调观察精度与表达的克制。组委会表示，希望选手少一点炫技，多一点对生活细节的照顾。</p>
+          </div>
+        </article>
+
+        <article class="news-item">
+          <img src="https://images.unsplash.com/photo-1434030216411-0b793f4b4173?auto=format&fit=crop&w=600&q=70" alt="选手在每日大赛中连续参赛打卡的记录页面">
+          <div>
+            <time datetime="2026-12-02">2026-12-02</time>
+            <h3>连续参赛 30 天：每日大赛「不中断徽章」上线</h3>
+            <p>针对长期参赛者，每日大赛新增不中断徽章。连续提交 30 天视为一级徽章，连续 90 天为二级，可在个人档案页与荣誉榜卡片上展示。</p>
+          </div>
+        </article>
+
+        <article class="news-item">
+          <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=600&q=70" alt="每日大赛评委团在讨论评分标准调整">
+          <div>
+            <time datetime="2026-11-30">2026-11-30</time>
+            <h3>每日大赛评分权重微调：互评占比提升至三成</h3>
+            <p>经过两轮公开讨论，每日大赛决定将选手互评权重从 25% 提升至 30%。评委组解释，这样能让「同行的眼光」在今日黑星评选中占据更合理的位置。</p>
+          </div>
+        </article>
+
+        <article class="news-item">
+          <img src="https://images.unsplash.com/photo-1553877522-43269d4ea984?auto=format&fit=crop&w=600&q=70" alt="每日大赛选手在不同赛道进行当日题目创作">
+          <div>
+            <time datetime="2026-11-28">2026-11-28</time>
+            <h3>每日大赛四个赛道参与人数差距缩小</h3>
+            <p>11 月数据显示，技能挑战赛道参与人数同比增长明显，团队协作赛道也因新增双人对辩项目而活跃度上升。每日大赛的赛道结构正在变得更加均衡。</p>
+          </div>
+        </article>
+
+        <article class="news-item">
+          <img src="https://images.unsplash.com/photo-1517048676732-d65bc937f952?auto=format&fit=crop&w=600&q=70" alt="每日大赛往期今日黑星选手分享参赛心得">
+          <div>
+            <time datetime="2026-11-25">2026-11-25</time>
+            <h3>三位今日黑星的经验：不要为今天的题目临时改变自己</h3>
+            <p>在每日大赛的选手分享会上，三位往期今日黑星提到同一个建议：保持稳定的表达方式，把精力放在把题理解透，而不是追着评委的喜好跑。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="alt-bg" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">FAQ</p>
+        <h2 id="faqTitle">关于每日大赛的常见问题</h2>
+        <p>如果这里没有你要的答案，可以通过页脚的联系方式找到每日大赛组委会。</p>
+      </div>
+
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">每日大赛每天都要参加吗？<span class="plus" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>不需要。每日大赛每天开赛，但参赛完全自愿，你可以按自己的时间选择参与的日期。连续参赛会有徽章记录，但中断也不会影响已有成绩。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">今日黑星是怎么选出来的？<span class="plus" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>当天的合规作品统一进入评分池，评委专业分占七成，选手互评分占三成，合计总分最高者即获得今日黑星。若出现同分，由评委组追加讨论确定。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">作品需要给到源文件吗？<span class="plus" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>常规赛道只需提交成品文件与创作说明。若作品进入今日黑星候选，组委会可能联系你补充过程截图，用于核对原创性。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">团队赛可以中途换人吗？<span class="plus" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>每日大赛的团队赛道以报名时的队伍名单为准，比赛期间不支持替换成员。若临时缺员，可联系组委会说明情况，由剩余成员完成提交。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">往期作品还能查看吗？<span class="plus" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>可以。每日大赛的所有今日黑星作品都会保留在荣誉榜中，可按日期回溯。非黑星作品默认仅在个人档案页可见。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section aria-labelledby="ctaTitle">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2 id="ctaTitle">订阅每日大赛开赛提醒</h2>
+          <p>留下邮箱，我们会把每日大赛当天的赛道与题目，在 08:00 前送达你的收件箱，不再错过任何一天。</p>
+        </div>
+        <form class="subscribe" id="subForm" novalidate>
+          <input type="email" id="subEmail" placeholder="请输入你的邮箱" aria-label="邮箱地址" required>
+          <button class="btn btn-primary" type="submit">立即订阅</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>每日大赛</h3>
+        <p>每日大赛是一年 365 天持续开赛的常态化竞赛，用统一的评分规则与「今日黑星」荣誉，让每一份认真完成的当日作品都被看见。</p>
+        <p>组委会办公时间：周一至周五 09:30-18:00</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#about">赛事简介</a></li>
+          <li><a href="#schedule">每日赛程</a></li>
+          <li><a href="#blackstar">今日黑星</a></li>
+          <li><a href="#honor">荣誉榜</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>参赛帮助</h3>
+        <ul>
+          <li><a href="#join">参与方式</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#news">赛事资讯</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系组委会</h3>
+        <ul>
+          <li>邮箱：hello@dailycontest.example</li>
+          <li>申诉窗口：赛后 24 小时内</li>
+          <li>合作咨询：coop@dailycontest.example</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 每日大赛组委会 · 每日不间断开赛</span>
+      <span>今日黑星 · 荣誉榜每日 20:00 更新</span>
+    </div>
+  </div>
+</footer>
+
+<div class="fab">
+  <button id="toTop" aria-label="回到顶部" title="回到顶部">↑</button>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalJoin" role="dialog" aria-modal="true" aria-labelledby="modalJoinTitle">
+  <div class="modal">
+    <button class="close" data-close aria-label="关闭弹窗">✕</button>
+    <h2 id="modalJoinTitle">报名参加每日大赛</h2>
+    <p>填写下方信息完成当日报名，系统将在开赛前 10 分钟向你的邮箱发送题目提醒。个人与小队均可在此提交。</p>
+    <form id="joinForm">
+      <label style="display:block;font-size:.88rem;font-weight:700;color:var(--ink);margin-bottom:.3rem;" for="joinName">选手 / 队伍名称</label>
+      <input id="joinName" type="text" required placeholder="例如：四点半小队" style="width:100%;padding:.62rem .9rem;border:1px solid var(--neutral-200);border-radius:10px;font:inherit;margin-bottom:.9rem;">
+      <label style="display:block;font-size:.88rem;font-weight:700;color:var(--ink);margin-bottom:.3rem;" for="joinEmail">联系邮箱</label>
+      <input id="joinEmail" type="email" required placeholder="name@example.com" style="width:100%;padding:.62rem .9rem;border:1px solid var(--neutral-200);border-radius:10px;font:inherit;margin-bottom:1.1rem;">
+      <button class="btn btn-primary" type="submit" style="width:100%;">提交报名</button>
+    </form>
+  </div>
+</div>
+
+<div class="modal-mask" id="modalVideo" role="dialog" aria-modal="true" aria-labelledby="modalVideoTitle">
+  <div class="modal">
+    <button class="close" data-close aria-label="关闭弹窗">✕</button>
+    <h2 id="modalVideoTitle">每日大赛参赛流程</h2>
+    <p>每日大赛的完整流程分为四段：08:00 发布当日题目与赛道说明；08:00 至 22:00 为你自己的创作时间；18:00 至 19:40 评委集中评分；20:00 公布今日黑星与全部得分。</p>
+    <p>首次参赛建议从文字写作或技能挑战赛道开始，这两类赛道对工具要求最低，也最容易在一天内完成完整作品。</p>
+    <button class="btn btn-primary" data-close>我知道了</button>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var menuToggle = document.getElementById('menuToggle');
+  var navList = document.getElementById('navList');
+  menuToggle.addEventListener('click', function(){
+    var open = navList.classList.toggle('open');
+    menuToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  navList.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      navList.classList.remove('open');
+      menuToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* Toast */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 赛程筛选与搜索 */
+  var chips = document.querySelectorAll('.chip');
+  var items = document.querySelectorAll('#schedList .sched-item');
+  var search = document.getElementById('schedSearch');
+  var empty = document.getElementById('schedEmpty');
+  var currentCat = 'all';
+
+  function applyFilter(){
+    var q = (search.value || '').trim().toLowerCase();
+    var visible = 0;
+    items.forEach(function(it){
+      var catOk = (currentCat === 'all') || (it.dataset.cat === currentCat);
+      var text = (it.textContent || '').toLowerCase();
+      var qOk = !q || text.indexOf(q) !== -1;
+      var show = catOk && qOk;
+      it.classList.toggle('hidden', !show);
+      if(show) visible++;
+    });
+    empty.classList.toggle('hidden', visible !== 0);
+  }
+  chips.forEach(function(c){
+    c.addEventListener('click', function(){
+      chips.forEach(function(x){ x.setAttribute('aria-pressed','false'); });
+      c.setAttribute('aria-pressed','true');
+      currentCat = c.dataset.filter;
+      applyFilter();
+    });
+  });
+  search.addEventListener('input', applyFilter);
+
+  /* 点赞 */
+  document.querySelectorAll('[data-like]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.getAttribute('aria-pressed') === 'true';
+      var countEl = btn.querySelector('.count');
+      var n = parseInt(countEl.textContent, 10);
+      countEl.textContent = on ? n - 1 : n + 1;
+      btn.setAttribute('aria-pressed', on ? 'false' : 'true');
+      showToast(on ? '已取消点赞' : '已为这位今日黑星点赞');
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('[data-fav]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.getAttribute('aria-pressed') === 'true';
+      btn.setAttribute('aria-pressed', on ? 'false' : 'true');
+      btn.textContent = on ? '☆' : '★';
+      btn.setAttribute('title', on ? '收藏' : '已收藏');
+      showToast(on ? '已取消收藏' : '已收藏到我的每日大赛清单');
+    });
+  });
+
+  /* 复制链接 */
+  document.querySelectorAll('[data-copy]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var url = location.href.split('#')[0] + '#honor';
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){
+          showToast('作品链接已复制');
+        }, function(){
+          showToast('复制失败，请手动复制地址栏链接');
+        });
+      } else {
+        var t = document.createElement('textarea');
+        t.value = url; document.body.appendChild(t); t.select();
+        try { document.execCommand('copy'); showToast('作品链接已复制'); }
+        catch(e){ showToast('复制失败，请手动复制地址栏链接'); }
+        document.body.removeChild(t);
+      }
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.closest('.faq-item');
+      var panel = item.querySelector('.faq-a');
+      var open = item.classList.contains('open');
+      if(open){
+        panel.style.maxHeight = '0px';
+        item.classList.remove('open');
+        q.setAttribute('aria-expanded','false');
+      } else {
+        panel.style.maxHeight = panel.scrollHeight + 'px';
+        item.classList.add('open');
+        q.setAttribute('aria-expanded','true');
+      }
+    });
+  });
+
+  /* 弹窗 */
+  function openModal(id){
+    var m = document.getElementById(id);
+    m.classList.add('open');
+    var f = m.querySelector('input, button');
+    if(f) f.focus();
+  }
+  function closeAllModals(){
+    document.querySelectorAll('.modal-mask.open').forEach(function(m){ m.classList.remove('open'); });
+  }
+  document.getElementById('openJoin').addEventListener('click', function(){ openModal('modalJoin'); });
+  document.getElementById('playVideo').addEventListener('click', function(){ openModal('modalVideo'); });
+  document.querySelectorAll('[data-close]').forEach(function(b){
+    b.addEventListener('click', closeAllModals);
+  });
+  document.querySelectorAll('.modal-mask').forEach(function(m){
+    m.addEventListener('click', function(e){ if(e.target === m) closeAllModals(); });
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape') closeAllModals();
+  });
+
+  /* 报名提交 */
+  document.getElementById('joinForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    var name = document.getElementById('joinName').value.trim();
+    var email = document.getElementById('joinEmail').value.trim();
+    if(!name || !email || email.indexOf('@') === -1){
+      showToast('请完整填写队伍名称与有效邮箱');
+      return;
+    }
+    closeAllModals();
+    this.reset();
+    showToast('报名成功，明日 08:00 前将推送每日大赛题目');
+  });
+
+  /* 订阅 */
+  document.getElementById('subForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    var v = document.getElementById('subEmail').value.trim();
+    if(!v || v.indexOf('@') === -1){
+      showToast('请输入有效的邮箱地址');
+      return;
+    }
+    this.reset();
+    showToast('订阅成功，每日大赛开赛提醒已开启');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 500);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+  </html>
